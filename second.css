@@ -1,0 +1,365 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#FFF8F5;
+
+    background-image:
+    radial-gradient(circle at 20% 20%, rgba(244,166,193,0.2), transparent 200px),
+    radial-gradient(circle at 80% 70%, rgba(205,180,219,0.2), transparent 250px);
+
+    color:#5b5560;
+    overflow-x:hidden;
+}
+
+/* =========================
+   BLOBS DECORATIFS
+========================= */
+
+.blob{
+    position:fixed;
+    z-index:-1;
+    filter:blur(60px);
+}
+
+.blob1{
+    width:250px;
+    height:250px;
+    background:#F4A6C1;
+    border-radius:60% 40% 70% 30%;
+    top:-50px;
+    left:-50px;
+}
+
+.blob2{
+    width:250px;
+    height:250px;
+    background:#CDB4DB;
+    border-radius:50%;
+    right:-80px;
+    top:250px;
+}
+
+.blob3{
+    width:200px;
+    height:200px;
+    background:#FFD6E8;
+    border-radius:50%;
+    bottom:-50px;
+    left:40%;
+}
+
+/* =========================
+   FLEURS
+========================= */
+
+.flower{
+    position:fixed;
+    z-index:-1;
+    opacity:0.35;
+    font-size:4rem;
+}
+
+.flower1{
+    top:30px;
+    right:60px;
+}
+
+.flower2{
+    bottom:80px;
+    left:40px;
+}
+
+.flower3{
+    top:60%;
+    right:20px;
+}
+.flower4{
+    bottom:150px;
+    right:150px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    text-align:center;
+    padding:60px 20px;
+}
+
+header img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+
+    box-shadow:
+    0 10px 30px rgba(244,166,193,0.4);
+}
+
+header h1{
+    font-size:4rem;
+    color:#F4A6C1;
+    margin-top:20px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    background:rgba(244,166,193,0.15);
+
+    backdrop-filter:blur(10px);
+
+    padding:40px;
+
+    border-radius:25px;
+
+    width:90%;
+    max-width:1000px;
+
+    margin:auto;
+}
+
+.hero h1{
+    color:#F4A6C1;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:70px 0;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#F4A6C1;
+}
+
+/* =========================
+   COMPETENCES
+========================= */
+
+.skills{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skills span{
+    background:#F4A6C1;
+    color:white;
+    padding:12px 22px;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.skills span:hover{
+    transform:translateY(-5px);
+}
+
+/* =========================
+   PROJETS
+========================= */
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    position:relative;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(244,166,193,0.25);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card::before{
+    content:"";
+    position:absolute;
+    inset:-2px;
+    border-radius:20px;
+    background:linear-gradient(
+        45deg,
+        #F4A6C1,
+        #FFD6E8,
+        #CDB4DB
+    );
+    z-index:-1;
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    color:#F4A6C1;
+    margin-bottom:10px;
+}
+
+.card-content p{
+    color:#666;
+}
+
+/* =========================
+   BOUTON
+========================= */
+
+.btn{
+    display:inline-block;
+
+    margin-top:20px;
+
+    background:#F4A6C1;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:15px 30px;
+
+    border-radius:40px;
+
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#ea8db0;
+    transform:scale(1.05);
+}
+
+/* =========================
+   SEPARATEUR
+========================= */
+
+.separator{
+    text-align:center;
+    font-size:2rem;
+    margin:40px 0;
+}
+
+/* =========================
+   FOOTER
+========================= */
+html{
+    scroll-behavior:smooth;
+}
+footer{
+    background:#F4A6C1;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:2.5rem;
+    }
+
+    header img{
+        width:140px;
+        height:140px;
+    }
+
+}
+details{
+    margin-top:15px;
+}
+
+summary{
+    cursor:pointer;
+    color:#F4A6C1;
+    font-weight:600;
+    margin-top:10px;
+}
+
+details p{
+    margin-top:10px;
+    line-height:1.6;
+    color:#666;
+}
+details{
+    margin-top:15px;
+}
+
+summary{
+    cursor:pointer;
+    color:#F4A6C1;
+    font-weight:bold;
+}
+
+details p{
+    margin-top:10px;
+    line-height:1.6;
+}
+.project-box{
+    background:white;
+    margin:20px auto;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(244,166,193,0.3);
+    max-width:800px;
+}
+
+.project-box summary{
+    font-size:1.2rem;
+    font-weight:bold;
+    color:#F4A6C1;
+    cursor:pointer;
+}
+
+.project-box p{
+    margin-top:15px;
+    line-height:1.7;
+    color:#666;
+}
+.dark{
+    background:#1e1e1e;
+    color:white;
+}
